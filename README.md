@@ -45,6 +45,8 @@ The application should now be running and you can check it in `http://localhost:
 
 Deployed on Netlify: [Aura by Netlify](https://auraby.netlify.app/)
 
+<img src="./preview.png" width="50%"/>
+
 ## Contributing
 
 Contributions are welcome! Please open an issue or submit a pull request.
