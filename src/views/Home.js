@@ -33,8 +33,7 @@ function Container() {
         <h4>Connect with Us</h4>
         <p>
           If you have any questions or feedback, we’d love to hear from you! Reach out through our GitHub repository to
-          open issues or submit pull requests. Aura is licensed under the MIT License, giving you the freedom to use,
-          modify, and distribute the software as you wish.
+          open issues or submit pull requests.
         </p>
         <p>
           Ready to get started? Check out the live app <a href="https://auraby.netlify.app/">here</a> and start
