@@ -59,4 +59,4 @@ git clone https://github.com/dejesusbg/aura.git && cd aura && npm install && npm
 
 Then open [localhost:8080](http://localhost:8080). If something breaks, [open an issue](https://github.com/dejesusbg/aura/issues) or send a pull request.
 
-The colours come from [monet](https://github.com/dejesusbg/monet) · MIT license
+The colours come from [monet](https://github.com/dejesusbg/monet) · [MIT license](LICENSE)
