@@ -8,7 +8,7 @@
 <p align="center"><b>Do good things, earn points, spend them on treats.</b><br>A habit tracker that feels like a game.</p>
 
 <p align="center">
-  <img src="preview.png" width="560" alt="Aura in dark mode, with habits worth points: read 20 pages, +10. Go for a run, +25. Water the plants, +5.">
+  <img src="preview.png" width="560" alt="Aura in dark mode, with habits worth points: read 20 pages, +10. Go for a run, +25. Water the plants, +5. Order a pizza, -40.">
 </p>
 
 
